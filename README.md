@@ -16,6 +16,7 @@ Official ad-platform MCP notes are from public docs as recorded on September 21,
 - [Kling](https://klingai.com) — video model. In that bakeoff, Kling 3.0 won the product packshot and the physics prompt.
 - [Runway](https://runwayml.com) — video generation product.
 - [Google DeepMind](https://deepmind.google) — Veo. Veo 3.1 Fast was one of the six models in the same bakeoff.
+- [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) — Generates narrated video drafts from a product brief and reference media and can revise earlier jobs by task ID.
 
 ## Ad intelligence and libraries
 
